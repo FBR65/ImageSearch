@@ -1,5 +1,5 @@
 """
-Gradio interface for the Qdrant Hackathon project.
+Gradio interface for the ImageSearch project.
 """
 
 import gradio as gr
@@ -403,7 +403,7 @@ with gr.Blocks(theme=gr.themes.Monochrome()) as demo:
     # Header
     gr.HTML("""
     <div style="text-align: center; margin-bottom: 20px;">
-        <h1 style="color: #333; margin-bottom: 10px;">🔍 Qdrant Hackathon - Image Search & Processing</h1>
+        <h1 style="color: #333; margin-bottom: 10px;">Image Search & Processing</h1>
         <p style="color: #666; margin: 0;">Upload, process, and search images using AI and vector databases</p>
     </div>
     """)

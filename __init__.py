@@ -1,5 +1,5 @@
 """
-Qdrant Hackathon Project
+Image Search
 A comprehensive image search and processing system with Gradio interface.
 """
 

@@ -1,5 +1,5 @@
 """
-Main entry point for the Qdrant Hackathon application.
+Main entry point for the ImageSearch application.
 """
 
 import sys
@@ -17,7 +17,7 @@ from config import Config
 def main():
     """Main entry point for the application."""
     parser = argparse.ArgumentParser(
-        description="Qdrant Hackathon - Image Search & Processing"
+        description="Image Search & Processing"
     )
     parser.add_argument(
         "--host",
@@ -78,7 +78,7 @@ def main():
     Config.QDRANT_PORT = args.qdrant_port
 
     if args.debug:
-        print("=== Qdrant Hackathon Configuration ===")
+        print("=== Configuration ===")
         print(f"Server: {Config.SERVER_NAME}:{Config.SERVER_PORT}")
         print(f"Share: {Config.SHARE}")
         print(f"Allowed Paths: {Config.get_allowed_paths()}")
@@ -87,7 +87,7 @@ def main():
         print(f"Qdrant: {Config.QDRANT_HOST}:{Config.QDRANT_PORT}")
         print("=====================================")
 
-    print("Starting Qdrant Hackathon application...")
+    print("Starting application...")
     print(f"Access the interface at: http://{Config.SERVER_NAME}:{Config.SERVER_PORT}")
 
     try:
